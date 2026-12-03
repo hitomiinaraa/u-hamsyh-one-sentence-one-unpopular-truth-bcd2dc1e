@@ -1,3 +1,4 @@
+// Entry text is final; this revision only documents the approach.
 import { mkdir, writeFile } from "node:fs/promises";
 
 const entry =
